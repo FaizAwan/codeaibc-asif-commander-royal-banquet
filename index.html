@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COMMANDER ROYAL BANQUET — Commander City Karachi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#f7f0e1;--cream:#fffaf0;--gold:#c9a24b;--gold2:#e8c97a;--maroon:#5c1220;--maroon2:#7a1a2c;--ink:#2b1a12}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Jost,sans-serif;background:var(--ivory);color:var(--ink);overflow-x:hidden}
+img{display:block;max-width:100%}
+nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:linear-gradient(rgba(40,5,12,.72),transparent);color:#fff}
+.logo{font-family:Cinzel,serif;font-weight:900;letter-spacing:.14em;font-size:clamp(13px,2.4vw,19px)} .logo span{color:var(--gold2)}
+nav a{color:#fff;text-decoration:none;margin-left:20px;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.book{white-space:nowrap;background:var(--gold);color:#2b1a12!important;padding:10px 18px;border-radius:99px;font-weight:600}
+@media(max-width:640px){nav a:not(.book){display:none}.logo{font-size:12px;letter-spacing:.08em}.book{padding:9px 13px;font-size:12px}}
+.heroWrap{height:340vh;position:relative;background:#1c040a}
+.hero{position:sticky;top:0;height:100svh;overflow:hidden;perspective:900px}
+.heroImg{position:absolute;inset:-6%;width:112%;height:112%;object-fit:cover;object-position:center 42%;will-change:transform;transform:scale(1.15)}
+.heroShade{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 30%,rgba(28,4,10,.55) 100%),linear-gradient(rgba(28,4,10,.35),transparent 35%,transparent 60%,rgba(28,4,10,.75))}
+.giant{z-index:4;position:absolute;left:50%;top:16%;transform:translateX(-50%);font-family:Cinzel,serif;font-weight:900;font-size:clamp(64px,17vw,250px);line-height:.9;letter-spacing:.04em;color:transparent;-webkit-text-stroke:2px rgba(232,201,122,.85);white-space:nowrap;will-change:transform,opacity}
+.curtain{position:absolute;top:0;bottom:0;width:52%;z-index:3;will-change:transform;background:repeating-linear-gradient(90deg,#4a0d19 0 26px,#6e1626 26px 52px,#3d0a15 52px 78px);box-shadow:inset 0 0 80px rgba(0,0,0,.7)}
+.curtain.l{left:0;border-right:3px solid var(--gold)} .curtain.r{right:0;border-left:3px solid var(--gold)}
+.heroText{position:absolute;z-index:4;left:0;right:0;bottom:9svh;text-align:center;color:#fff;padding:0 20px}
+.heroText .kick{letter-spacing:.45em;text-transform:uppercase;color:var(--gold2);font-size:clamp(11px,2.4vw,15px)}
+.heroText h1{font-family:Cinzel,serif;font-size:clamp(34px,8.5vw,92px);line-height:1.02;margin:10px 0;text-shadow:0 6px 40px rgba(0,0,0,.7)}
+.heroText h1 em{color:var(--gold2);font-style:normal}
+.heroText p{font-size:clamp(15px,2.6vw,20px);font-weight:300}
+.caption{position:absolute;z-index:4;left:50%;top:44%;transform:translate(-50%,-50%);text-align:center;color:#fff;opacity:0;will-change:opacity,transform;width:92%}
+.caption h2{font-family:Cinzel,serif;font-size:clamp(30px,7vw,72px);text-shadow:0 6px 40px rgba(0,0,0,.8)}
+.caption p{letter-spacing:.3em;text-transform:uppercase;color:var(--gold2);font-size:clamp(11px,2.4vw,15px)}
+.scrollHint{position:absolute;z-index:5;bottom:22px;left:50%;transform:translateX(-50%);color:#fff;letter-spacing:.35em;font-size:11px;text-transform:uppercase;animation:bob 1.8s ease-in-out infinite}
+@keyframes bob{50%{transform:translate(-50%,8px)}}
+.spark{position:absolute;border-radius:50%;background:radial-gradient(circle,#ffe9b0,transparent 70%);pointer-events:none;z-index:2}
+section{padding:90px 5vw}
+.secHead{text-align:center;max-width:760px;margin:0 auto 48px}
+.secHead .kick{letter-spacing:.4em;text-transform:uppercase;color:var(--maroon2);font-size:12px}
+.secHead h2{font-family:Cinzel,serif;font-size:clamp(32px,6vw,58px);color:var(--maroon);margin:10px 0}
+.secHead p{font-weight:300;font-size:18px}
+.rule{width:120px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:18px auto}
+.halls{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:26px;max-width:1240px;margin:auto}
+.card{background:var(--cream);border:1px solid #e6d5ae;border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(92,18,32,.12)}
+.card .ph{height:250px;overflow:hidden}.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.card:hover .ph img{transform:scale(1.08)}
+.card .bd{padding:26px}.card h3{font-family:Cinzel,serif;font-size:26px;color:var(--maroon)}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.meta span{background:#f3e7cb;color:#7a5a17;padding:6px 12px;border-radius:99px;font-size:13px;font-weight:500}
+.card p{font-weight:300;line-height:1.6}
+.price{margin-top:18px;font-size:15px}.price b{font-family:Cinzel,serif;font-size:26px;color:var(--maroon)}
+.demo{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#a07c2c}
+.dark{background:linear-gradient(160deg,#2a060f,var(--maroon) 60%,#3d0a15);color:var(--ivory)}
+.dark .secHead h2{color:var(--gold2)} .dark .secHead .kick{color:var(--gold2)}
+.packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px;max-width:1240px;margin:auto}
+.pack{background:rgba(255,250,240,.06);border:1px solid rgba(232,201,122,.45);border-radius:22px;padding:34px 28px}
+.pack.hot{background:linear-gradient(170deg,#fffaf0,#f3e2bb);color:var(--ink)}
+.pack h3{font-family:Cinzel,serif;font-size:24px;letter-spacing:.08em}
+.pack .amt{font-family:Cinzel,serif;font-size:40px;margin:14px 0 4px;color:var(--gold2)} .pack.hot .amt{color:var(--maroon)}
+.pack ul{list-style:none;margin:20px 0;line-height:2;font-weight:300}
+.pack li:before{content:"✦ ";color:var(--gold)}
+.pack button{width:100%;padding:15px;border:0;border-radius:99px;background:var(--gold);font:600 16px Jost;cursor:pointer;color:#2b1a12;min-height:48px}
+.galWrap{overflow:hidden;cursor:grab;touch-action:pan-y}
+.gal{display:flex;gap:20px;width:max-content;padding:6px 5vw;will-change:transform}
+.gal figure{width:min(78vw,520px);border-radius:22px;overflow:hidden;position:relative;flex:none;box-shadow:0 24px 50px rgba(92,18,32,.18)}
+.gal img{width:100%;height:380px;object-fit:cover;pointer-events:none}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 22px 18px;color:#fff;background:linear-gradient(transparent,rgba(28,4,10,.85));font-family:Cinzel,serif;font-size:20px}
+.dragHint{text-align:center;letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:#a07c2c;margin-top:20px}
+.bookGrid{display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:1140px;margin:auto;align-items:center}
+@media(max-width:820px){.bookGrid{grid-template-columns:1fr}.bookGrid .ph img{height:340px!important}}
+.bookGrid .ph{border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(92,18,32,.25)}
+.bookGrid .ph img{height:560px;width:100%;object-fit:cover}
+form{background:var(--cream);border:1px solid #e6d5ae;border-radius:24px;padding:34px;box-shadow:0 24px 50px rgba(92,18,32,.12)}
+form h3{font-family:Cinzel,serif;font-size:28px;color:var(--maroon);margin-bottom:20px}
+label{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#7a5a17;margin:16px 0 7px}
+input,select{width:100%;padding:14px 16px;border:1px solid #ddc896;border-radius:14px;font:400 16px Jost;background:#fff;color:var(--ink);min-height:48px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.submit{width:100%;margin-top:26px;padding:16px;border:0;border-radius:99px;background:linear-gradient(90deg,var(--maroon2),var(--maroon));color:#fff;font:600 17px Jost;cursor:pointer;min-height:52px}
+#result{display:none;margin-top:20px;background:#f3e7cb;border:1px dashed var(--gold);border-radius:16px;padding:18px;line-height:1.7}
+#result button{margin-top:12px;padding:11px 20px;border:0;border-radius:99px;background:var(--gold);font:600 15px Jost;cursor:pointer;min-height:44px}
+footer{background:#1c040a;color:#e8dcc0;text-align:center;padding:64px 20px calc(40px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+footer .logo{font-size:24px} footer p{font-weight:300;margin-top:12px;line-height:1.8}
+.reveal{opacity:1;transform:none;transition:.9s cubic-bezier(.2,.7,.2,1)} body.js .reveal:not(.in){opacity:0;transform:translateY(36px)}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.scrollHint{animation:none}}
+</style></head><body>
+<nav><div class="logo">COMMANDER <span>ROYAL</span> BANQUET</div><div><a href="#halls">Halls</a><a href="#packages">Packages</a><a href="#gallery">Gallery</a><a class="book" href="#book">Book a Date</a></div></nav>
+<div class="heroWrap" id="heroWrap"><div class="hero" id="hero">
+<img class="heroImg" id="heroImg" src="__IMG0__" alt="Grand maroon and gold wedding stage with flowers and lanterns">
+<div class="heroShade"></div><div class="giant" id="giant">ROYAL</div>
+<div class="curtain l" id="curL"></div><div class="curtain r" id="curR"></div>
+<div class="heroText" id="heroText"><div class="kick">Commander City · Karachi</div><h1>COMMANDER<br><em>ROYAL BANQUET</em></h1><p>Scroll — the curtains open, and the celebration begins.</p></div>
+<div class="caption" id="cap1"><p>Crystal Chandeliers</p><h2>Light Like Jewellery</h2></div>
+<div class="caption" id="cap2"><p>The Grand Stage</p><h2>Where Two Hearts<br>Take Their Throne</h2></div>
+<div class="scrollHint" id="hint">Scroll ↓</div>
+</div></div>
+<section id="halls"><div class="secHead reveal"><div class="kick">Three Halls · One Address</div><h2>Choose Your Hall</h2><div class="rule"></div><p>Ivory, gold and deep maroon — every hall dressed like a palace, sized for your guest list.</p></div>
+<div class="halls">
+<article class="card reveal"><div class="ph"><img src="__IMG1__" alt="Grand Crown Hall with golden chandeliers"></div><div class="bd"><h3>Grand Crown Hall</h3><div class="meta"><span>Up to 1,200 guests</span><span>Crystal ceiling</span><span>Grand stage</span></div><p>Our flagship. A dome of golden light, twin LED walls and a stage built for a royal entrance.</p><div class="price"><span class="demo">Demo price</span><br><b>Rs 850,000</b> / event</div></div></article>
+<article class="card reveal"><div class="ph"><img src="__IMG2__" alt="Crystal Hall in ivory and gold with chandeliers"></div><div class="bd"><h3>Crystal Hall</h3><div class="meta"><span>Up to 700 guests</span><span>Ivory &amp; gold</span><span>Floral ceiling</span></div><p>Soft ivory drapes, hanging flowers and chandeliers over a glowing white stage. Made for receptions.</p><div class="price"><span class="demo">Demo price</span><br><b>Rs 550,000</b> / event</div></div></article>
+<article class="card reveal"><div class="ph"><img src="__IMG3__" alt="Pearl Hall with floral stage and crystal chandeliers"></div><div class="bd"><h3>Pearl Hall</h3><div class="meta"><span>Up to 350 guests</span><span>Garden stage</span><span>Intimate</span></div><p>A floral garden indoors — perfect for engagements, henna nights and smaller family celebrations.</p><div class="price"><span class="demo">Demo price</span><br><b>Rs 320,000</b> / event</div></div></article>
+</div></section>
+<section class="dark" id="packages"><div class="secHead reveal"><div class="kick">All-Inclusive</div><h2>Packages</h2><div class="rule"></div><p>Hall, stage, lighting, seating and service — one booking, zero tension.</p></div>
+<div class="packs">
+<div class="pack reveal"><h3>SILVER</h3><div class="amt">Rs 2,450</div><span class="demo">Demo price · per guest</span><ul><li>Pearl or Crystal Hall</li><li>Classic stage &amp; floral backdrop</li><li>Round tables, gold chairs</li><li>Standard lighting &amp; sound</li><li>Bridal room</li></ul><button data-pack="Silver — Rs 2,450 per guest (demo)">Choose Silver</button></div>
+<div class="pack hot reveal"><h3>GOLD ★ Most Booked</h3><div class="amt">Rs 3,850</div><span class="demo">Demo price · per guest</span><ul><li>Any hall, incl. Grand Crown</li><li>Signature maroon-gold stage</li><li>Chandelier &amp; spotlight show</li><li>LED wall + live camera feed</li><li>Bridal suite + groom lounge</li><li>Valet parking</li></ul><button data-pack="Gold — Rs 3,850 per guest (demo)">Choose Gold</button></div>
+<div class="pack reveal"><h3>ROYAL CROWN</h3><div class="amt">Rs 5,950</div><span class="demo">Demo price · per guest</span><ul><li>Grand Crown Hall, full venue</li><li>Custom theme &amp; fresh flowers</li><li>Couple entry production</li><li>Premium catering counters</li><li>Dedicated event manager</li></ul><button data-pack="Royal Crown — Rs 5,950 per guest (demo)">Choose Royal Crown</button></div>
+</div></section>
+<section id="gallery" style="padding-left:0;padding-right:0"><div class="secHead reveal"><div class="kick">Inside The Banquet</div><h2>Drag Through The Hall</h2><div class="rule"></div></div>
+<div class="galWrap" id="galWrap"><div class="gal" id="gal">
+<figure><img src="__IMG0__" alt="Maroon and gold wedding stage"><figcaption>The Royal Stage</figcaption></figure>
+<figure><img src="__IMG1__" alt="Grand hall golden chandelier dome"><figcaption>Grand Crown Hall</figcaption></figure>
+<figure><img src="__IMG4__" alt="Colourful henna night stage decoration"><figcaption>Henna Night Setup</figcaption></figure>
+<figure><img src="__IMG5__" alt="Gold table setting with candles and roses"><figcaption>Gold Table Setting</figcaption></figure>
+<figure><img src="__IMG2__" alt="Ivory crystal hall stage"><figcaption>Crystal Hall</figcaption></figure>
+<figure><img src="__IMG3__" alt="Floral garden stage in Pearl Hall"><figcaption>Pearl Hall</figcaption></figure>
+</div></div><div class="dragHint">← Drag →</div></section>
+<section id="book" style="background:linear-gradient(#f7f0e1,#f1e3c4)"><div class="secHead reveal"><div class="kick">Reserve Your Date</div><h2>Book The Banquet</h2><div class="rule"></div><p>Pick a date and hall — we prepare your booking summary instantly.</p></div>
+<div class="bookGrid"><div class="ph reveal"><img src="__IMG1__" alt="Grand Crown Hall ready for a wedding"></div>
+<form id="bookForm" class="reveal"><h3>Your Celebration</h3>
+<label for="name">Your name</label><input id="name" required placeholder="e.g. Ahmed Khan">
+<div class="row"><div><label for="date">Event date</label><input id="date" type="date" required></div>
+<div><label for="guests">Guests</label><input id="guests" type="number" min="50" max="1500" value="500" required></div></div>
+<div class="row"><div><label for="hall">Hall</label><select id="hall"><option>Grand Crown Hall</option><option>Crystal Hall</option><option>Pearl Hall</option></select></div>
+<div><label for="event">Event</label><select id="event"><option>Wedding</option><option>Reception</option><option>Engagement</option><option>Henna Night</option><option>Corporate Event</option></select></div></div>
+<label for="pack">Package</label><select id="pack"><option>Gold — Rs 3,850 per guest (demo)</option><option>Silver — Rs 2,450 per guest (demo)</option><option>Royal Crown — Rs 5,950 per guest (demo)</option></select>
+<button class="submit" type="submit">Check My Date ✦</button>
+<div id="result" role="status"></div></form></div></section>
+<footer><div class="logo">COMMANDER <span style="color:var(--gold2)">ROYAL</span> BANQUET</div>
+<p>Commander City, Karachi<br>Weddings · Receptions · Engagements · Henna Nights · Corporate Events<br><span class="demo">Demo website — prices shown are demo prices</span></p></footer>
+<script>
+var wrap=document.getElementById('heroWrap'),img=document.getElementById('heroImg'),giant=document.getElementById('giant'),
+curL=document.getElementById('curL'),curR=document.getElementById('curR'),ht=document.getElementById('heroText'),
+cap1=document.getElementById('cap1'),cap2=document.getElementById('cap2'),hint=document.getElementById('hint');
+function clamp(v){return Math.max(0,Math.min(1,v))}
+function seg(p,a,b){return clamp((p-a)/(b-a))}
+function hero(){
+ var r=wrap.getBoundingClientRect(),total=wrap.offsetHeight-innerHeight,p=clamp(-r.top/total);
+ var open=.22+.78*seg(p,0,.28), dive=seg(p,.15,1);
+ curL.style.transform='translateX('+(-105*open)+'%)'; curR.style.transform='translateX('+(105*open)+'%)';
+ var zoom=innerWidth<640?1.45:1.15;
+ img.style.transform='scale('+(zoom+dive*1.25)+') translateY('+(dive*4)+'%)';
+ giant.style.transform='translateX(-50%) translateY('+(-p*160)+'px) scale('+(1+p*.7)+')';
+ giant.style.opacity=String(1-seg(p,.35,.6));
+ ht.style.opacity=String(1-seg(p,.22,.42)); ht.style.transform='translateY('+(-seg(p,.22,.42)*60)+'px)';
+ var c1=seg(p,.45,.58)*(1-seg(p,.68,.78)); cap1.style.opacity=c1; cap1.style.transform='translate(-50%,-50%) scale('+(0.92+c1*.08)+')';
+ var c2=seg(p,.8,.92); cap2.style.opacity=c2; cap2.style.transform='translate(-50%,-50%) scale('+(0.92+c2*.08)+')';
+ hint.style.opacity=String(1-seg(p,0,.12));
+}
+addEventListener('scroll',function(){requestAnimationFrame(hero)},{passive:true});addEventListener('resize',hero);hero();
+var heroEl=document.getElementById('hero');
+for(var i=0;i<26;i++){var s=document.createElement('div');s.className='spark';var sz=4+Math.random()*14;
+s.style.cssText='width:'+sz+'px;height:'+sz+'px;left:'+(Math.random()*100)+'%;top:'+(Math.random()*90)+'%;opacity:'+(.35+Math.random()*.6);
+heroEl.appendChild(s);s.animate([{transform:'translateY(0)'},{transform:'translateY(-'+(30+Math.random()*70)+'px)'}],{duration:2600+Math.random()*3200,direction:'alternate',iterations:Infinity,easing:'ease-in-out'});}
+document.body.classList.add('js');
+setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight*1.4)el.classList.add('in')})},600);setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})},3500);
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:0,rootMargin:'0px 0px 120% 0px'});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+var gw=document.getElementById('galWrap'),gal=document.getElementById('gal'),gx=0,startX=0,startGx=0,drag=false;
+function maxX(){return Math.max(0,gal.scrollWidth-innerWidth+40)}
+function setX(v){gx=Math.max(-maxX(),Math.min(0,v));gal.style.transform='translateX('+gx+'px)'}
+gw.addEventListener('pointerdown',function(e){drag=true;startX=e.clientX;startGx=gx;gw.setPointerCapture(e.pointerId)});
+gw.addEventListener('pointermove',function(e){if(drag)setX(startGx+e.clientX-startX)});
+['pointerup','pointercancel'].forEach(function(t){gw.addEventListener(t,function(){drag=false})});
+document.querySelectorAll('[data-pack]').forEach(function(b){b.addEventListener('click',function(){
+ document.getElementById('pack').value=b.dataset.pack;
+ document.getElementById('book').scrollIntoView({behavior:'smooth'});});});
+var form=document.getElementById('bookForm'),res=document.getElementById('result');
+document.getElementById('date').min=new Date().toISOString().split('T')[0];
+form.addEventListener('submit',function(e){e.preventDefault();
+ var name=document.getElementById('name').value.trim(),date=document.getElementById('date').value,
+ guests=+document.getElementById('guests').value,hall=document.getElementById('hall').value,
+ ev=document.getElementById('event').value,pack=document.getElementById('pack').value;
+ var per=pack.indexOf('5,950')>-1?5950:pack.indexOf('2,450')>-1?2450:3850;
+ var nice=new Date(date+'T00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+ var text='COMMANDER ROYAL BANQUET — Booking Request\nName: '+name+'\nEvent: '+ev+'\nDate: '+nice+'\nHall: '+hall+'\nGuests: '+guests+'\nPackage: '+pack+'\nEstimated total (demo): Rs '+(per*guests).toLocaleString('en-PK')+'\nVenue: Commander City, Karachi';
+ res.style.display='block';
+ res.innerHTML='<b>✦ '+nice+'</b> — '+hall+' noted for your '+ev.toLowerCase()+', '+name+'.<br>Estimated total (demo): <b>Rs '+(per*guests).toLocaleString('en-PK')+'</b> for '+guests+' guests.<br><button type="button" id="copyBtn">Copy Booking Summary</button>';
+ document.getElementById('copyBtn').addEventListener('click',function(){
+  if(navigator.clipboard)navigator.clipboard.writeText(text);
+  this.textContent='Copied ✓';});
+ res.scrollIntoView({behavior:'smooth',block:'nearest'});});
+</script><script src="imgs0.js"></script><script src="imgs1.js"></script><script>(function(){function fix(){document.querySelectorAll('img').forEach(function(im){var s=im.getAttribute('src')||'';var m=s.match(/__IMG(\d+)__/);if(m&&window.__IMGS[m[1]])im.src=window.__IMGS[m[1]];});document.querySelectorAll('[style]').forEach(function(el){var st=el.getAttribute('style');if(st&&st.indexOf('__IMG')>-1)el.setAttribute('style',st.replace(/__IMG(\d+)__/g,function(_,n){return window.__IMGS[n]||'';}));});}document.addEventListener('DOMContentLoaded',fix);setInterval(fix,800);})();</script></body></html>

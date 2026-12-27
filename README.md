@@ -1,2 +1,5 @@
-# codeaibc-asif-commander-royal-banquet
-COMMANDER ROYAL BANQUET by Asif
+# COMMANDER ROYAL BANQUET
+
+Built by **Asif** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/asif/commander-royal-banquet/
